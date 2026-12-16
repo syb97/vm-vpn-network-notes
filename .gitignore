@@ -1,0 +1,16 @@
+.private/
+generated/
+dist/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.utm/
+*.raw
+*.qcow2
+*.iso
+*.deb
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+feilian_vm
