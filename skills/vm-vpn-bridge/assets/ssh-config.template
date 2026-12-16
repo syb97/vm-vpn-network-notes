@@ -1,0 +1,7 @@
+Host feilian-vm feilian
+    HostName __VM_IP__
+    User __VM_USER__
+    IdentityFile ~/.ssh/feilian_vm
+    StrictHostKeyChecking ask
+
+__TARGET_BLOCKS__

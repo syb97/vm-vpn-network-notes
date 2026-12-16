@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.feilian-socks-bridge</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/ssh</string>
+    <string>-F</string>
+    <string>/dev/null</string>
+    <string>-N</string>
+    <string>-T</string>
+    <string>-L</string>
+    <string>127.0.0.1:__LOCAL_BRIDGE_PORT__:127.0.0.1:__SOCKS_PORT__</string>
+    <string>-o</string>
+    <string>ExitOnForwardFailure=yes</string>
+    <string>-o</string>
+    <string>BatchMode=yes</string>
+    <string>-o</string>
+    <string>ConnectTimeout=8</string>
+    <string>-o</string>
+    <string>ServerAliveInterval=20</string>
+    <string>-o</string>
+    <string>ServerAliveCountMax=3</string>
+    <string>-o</string>
+    <string>IdentitiesOnly=yes</string>
+    <string>-o</string>
+    <string>StrictHostKeyChecking=accept-new</string>
+    <string>-o</string>
+    <string>__BRIDGE_KNOWN_HOSTS_OPTION_XML__</string>
+    <string>-i</string>
+    <string>__MAC_HOME_XML__/.ssh/feilian_vm</string>
+    <string>-l</string>
+    <string>__VM_USER__</string>
+    <string>__VM_IP__</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>KeepAlive</key>
+  <true/>
+  <key>ThrottleInterval</key>
+  <integer>15</integer>
+  <key>LimitLoadToSessionType</key>
+  <string>Aqua</string>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>Umask</key>
+  <integer>63</integer>
+  <key>StandardOutPath</key>
+  <string>__MAC_HOME_XML__/Library/Logs/FeilianBridge/ssh-bridge.log</string>
+  <key>StandardErrorPath</key>
+  <string>__MAC_HOME_XML__/Library/Logs/FeilianBridge/ssh-bridge.log</string>
+</dict>
+</plist>
