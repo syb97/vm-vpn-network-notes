@@ -1,0 +1,4 @@
+interface:
+  display_name: "虚拟机 VPN 网络桥接"
+  short_description: "搭建或迁移 Mac 与 Ubuntu 虚拟机的应用级 VPN 网络桥接"
+  default_prompt: "使用 $vm-vpn-bridge 检查或搭建 Mac、Ubuntu 虚拟机、飞连、独立 Chrome 和 VS Code Remote-SSH 的网络接入，并分层验证。"
